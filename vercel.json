@@ -1,0 +1,7 @@
+{
+  "name": "ai-image-recog",
+  "version": 1,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/dashboard.html" }
+  ]
+}
