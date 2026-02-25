@@ -1,3 +1,4 @@
+# ?? [Live Demo](https://ai-image-recog.vercel.app)
 # AI Image Recognition Core
 
 Advanced computer vision pipeline with neural detection and heatmap spatial analysis.
